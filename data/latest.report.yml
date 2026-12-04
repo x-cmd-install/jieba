@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.42.1"
   latestRelease: "v0.42.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-03T00:26:18Z
+  collectedAt: 2026-12-04T01:42:52Z
 timeline:
   created: 2012-09-29
   lastCommit: 2020-02-15
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2020-01-20
   lastPrerelease: 
 popularity:
-  star: 35266
+  star: 35268
   watcher: 1247
   fork: 6669
   release: 9
@@ -28,63 +28,63 @@ language:
 totalBytes: 14120514
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
     mergedPR: 0
-    openPR: 4
+    openPR: 3
     closedIssue: 0
     openIssue: 2
     commit: 0
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 0
     mergedPR: 0
-    openPR: 7
+    openPR: 6
     closedIssue: 0
     openIssue: 4
     commit: 0
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 0
     mergedPR: 0
-    openPR: 7
+    openPR: 6
     closedIssue: 0
     openIssue: 4
     commit: 0
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 0
     mergedPR: 0
-    openPR: 7
+    openPR: 6
     closedIssue: 0
     openIssue: 4
     commit: 0
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 0
     mergedPR: 0
-    openPR: 7
+    openPR: 6
     closedIssue: 0
     openIssue: 10
     commit: 0
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 0
     mergedPR: 0
-    openPR: 9
+    openPR: 8
     closedIssue: 0
     openIssue: 26
     commit: 0
 total:
   release: 9
   mergedPR: 96
-  openPR: 61
+  openPR: 60
   closedIssue: 231
   openIssue: 649
   commit: 523
 ---
 path: /home/runner/.x-repo/github.com/fxsjy/jieba
-collectedAt: 2026-12-03T00:26:26Z
+collectedAt: 2026-12-04T01:42:56Z
 loc:
   Prolog:
     code: 723708
