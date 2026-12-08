@@ -1,16 +1,3 @@
-- repo: openeuler_22_03_lts_sp1
-  srcname: jieba
-  binnames:
-    - python3-jieba
-  visiblename: jieba
-  version: 0.42.1
-  origversion: 0.42.1-1.oe2203sp1
-  status: unique
-  summary: Chinese word segmentation software
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: openeuler_22_03_lts_sp3
   srcname: jieba
   binnames:
