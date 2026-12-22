@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 35,273 · **Forks**: 6,663 · **Open issues**: 881 · **Contributors**: 39
+- **Stars**: 35,275 · **Forks**: 6,663 · **Open issues**: 881 · **Contributors**: 39
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 96 · **Open PRs**: 67 · **Closed issues**: 231 · **Open issues**: 650 · **Commits**: 523
+- **Releases**: 9 · **Merged PRs**: 96 · **Open PRs**: 68 · **Closed issues**: 231 · **Open issues**: 650 · **Commits**: 523
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 10 | 0 | 2 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 10 | 0 | 4 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 13 | 0 | 5 | 0 |
-| last180d | 2026-06-24 | 0 | 0 | 13 | 0 | 5 | 0 |
-| 360d | 2025-12-26 | 0 | 0 | 13 | 0 | 11 | 0 |
-| last720d | 2024-12-31 | 0 | 0 | 15 | 0 | 27 | 0 |
+| 30d | 2026-11-22 | 0 | 0 | 11 | 0 | 2 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 11 | 0 | 4 | 0 |
+| 90d | 2026-09-23 | 0 | 0 | 14 | 0 | 5 | 0 |
+| last180d | 2026-06-25 | 0 | 0 | 14 | 0 | 5 | 0 |
+| 360d | 2025-12-27 | 0 | 0 | 14 | 0 | 11 | 0 |
+| last720d | 2025-01-01 | 0 | 0 | 16 | 0 | 27 | 0 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for jieba lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:15:02Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:04:40Z._
